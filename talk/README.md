@@ -9,3 +9,5 @@ Screenshots of one ticket (B6) going through the factory, used in the talk deck 
 | 03-fix.png | The fix, commit 5bdc127 |
 | 04-gate.png | The gate result in pull request 3 |
 | 05-pull-request.png | Pull request 3, merged |
+| 06-skill.png | The stages in `.claude/skills/factory/SKILL.md`, lines 19 to 30, rendered from the file on 15 Dec 2026 |
+| 07-subagent.png | The top of `.claude/agents/factory-reviewer.md`, rendered from the file on 15 Dec 2026 |
